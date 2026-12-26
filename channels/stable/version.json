@@ -1,0 +1,1 @@
+{"channel":"stable","client_activation_allowed":false,"enabled":false,"message":"No production update. Existing application update channels remain unchanged.","schema":"zorix-infrastructure-status-v1","status":"production-disabled","update_available":false}
