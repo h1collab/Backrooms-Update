@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<title>Backrooms Update — Infrastructure Test</title>
+<style>
+:root{color-scheme:dark;--bg:#141716;--panel:#1b201e;--ink:#f3eee1;--sub:#a7afa5;--amber:#e3c587;--rule:#3b4039}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 system-ui,sans-serif}
+main{width:min(720px,100%);margin:0 auto;padding:10vh 24px 64px}header{border-top:2px solid var(--amber);padding-top:25px;margin-bottom:32px}
+.kicker{letter-spacing:.16em;font-size:12px;color:var(--amber);text-transform:uppercase;font-weight:650}h1{font-size:clamp(28px,6vw,48px);line-height:1.13;margin:10px 0 15px;letter-spacing:-.03em}
+p{color:var(--sub);margin:8px 0 18px}.panel{padding:20px 24px;background:var(--panel);border:1px solid var(--rule);margin:14px 0}
+h2{font-size:19px;margin:0 0 4px}a{color:var(--amber);text-decoration-thickness:1px;text-underline-offset:3px}
+a:focus-visible{outline:2px solid var(--amber);outline-offset:4px}ul{margin:9px 0;padding-left:22px}
+.badge{font-size:12px;letter-spacing:.08em;text-transform:uppercase;border:1px solid var(--rule);padding:3px 8px;display:inline-block;margin-bottom:12px}
+footer{padding-top:16px;color:var(--sub);font-size:13px;border-top:1px solid var(--rule);margin-top:28px}
+</style>
+</head>
+<body><main>
+<header><div class="kicker">Backrooms · distribution infrastructure</div><h1>Update service test</h1><p>Independent static verification endpoint. No production update is available, and no game client may activate these files.</p></header>
+<section class="panel"><div class="badge">Disabled</div><h2>Stable channel</h2><p>No update. Existing official application distribution is unchanged.</p><a href="version.json">Read stable status</a></section>
+<section class="panel"><div class="badge">Synthetic fixture only</div><h2>Test channel</h2><p>Verify a signed manifest and a small original synthetic JSON file. This is not game content or an installable update.</p><ul><li><a href="channels/test/version.json">Exact signed metadata</a></li><li><a href="channels/test/version.sig">Detached test signature</a></li><li><a href="channels/test/test-public.pem">Test public key</a></li><li><a href="channels/test/fixture.json">Synthetic fixture</a></li></ul></section>
+<footer>No production signing key, game files, account credentials, analytics, or automatic update client are present.</footer>
+</main></body></html>
